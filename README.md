@@ -1,6 +1,6 @@
 # Explainable and Trustworthy Solar Power Forecasting
-
-Code, data and result tables for the paper *Explainable and Trustworthy Solar Power Forecasting: Conformal Prediction Intervals with Stability-Tested SHAP Explanations* (IRSES 2027).
+**Note:** the numbers reported in the paper come from `results/revision/`. The folder `results/main/` contains the output of the first version of the analysis and is kept for completeness; some of its values were superseded in the revision.
+Code, data and result tables for the paper *Explainable and Trustworthy Solar Power Forecasting: Conformal Prediction Intervals with Stability-Tested SHAP Explanations* 
 
 The pipeline forecasts PV power 3 h ahead with LightGBM, builds 90 % prediction intervals (raw quantile regression, split conformal, CQR, adaptive conformal inference and rolling calibration) and explains the forecasts with SHAP. The explanations are tested for stability (random seeds, left-out training years, 2 % input noise, physical monotonicity).
 
