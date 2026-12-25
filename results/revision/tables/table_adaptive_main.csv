@@ -1,0 +1,6 @@
+Method,PICP_pct,MPIW,IntervalScore,month_min,month_max,month_MAD_from_90
+CQR,89.12,108.67,171.04,80.89,95.13,3.43
+ACI-CQR (gamma=0.01),90.08,119.35,170.27,87.85,93.55,1.54
+Rolling-CQR (90 d),88.87,109.9,171.58,79.64,94.16,3.52
+Split conformal,87.77,119.39,229.46,73.87,99.03,6.23
+ACI-split (gamma=0.01),90.1,132.1,212.16,87.9,93.87,1.37

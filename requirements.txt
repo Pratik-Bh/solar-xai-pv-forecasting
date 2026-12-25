@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+requests
+lightgbm
+xgboost
+shap
+pvlib
+nbformat

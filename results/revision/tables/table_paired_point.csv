@@ -1,0 +1,8 @@
+Comparison,dnRMSE_pct_points,CI_low,CI_high,p_boot,DM_t,p_DM,p_boot_Holm,p_DM_Holm
+"LightGBM - Persistence (same hour, day before)",-6.6493,-8.1504,-5.0484,0.0,-4.5254,0.0,0.0,0.0
+LightGBM - Persistence (current value),-72.2666,-73.7418,-70.8535,0.0,-19.6938,0.0,0.0,0.0
+LightGBM - Smart persistence (empirical clear-sky),-4.1412,-6.3497,-2.385,0.0,-3.4767,0.0006,0.0,0.0011
+LightGBM - Smart persistence (physical clear-sky),-15.6785,-16.6952,-14.6867,0.0,-14.7078,0.0,0.0,0.0
+LightGBM - Ridge regression,-4.069,-4.8763,-3.2439,0.0,-5.4207,0.0,0.0,0.0
+LightGBM - Random forest,-0.9044,-1.281,-0.5412,0.0,-3.7451,0.0002,0.0,0.0006
+LightGBM - XGBoost,-0.0218,-0.1805,0.1716,0.754,-0.3482,0.7279,0.754,0.7279

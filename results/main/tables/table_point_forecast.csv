@@ -1,0 +1,5 @@
+Model,MAE,RMSE,nRMSE_pct,R2
+Persistence (same hour yesterday),37.305,70.933,18.723,0.916
+Persistence (current value),271.155,319.524,84.34,-0.711
+Ridge regression,39.014,61.157,16.143,0.937
+LightGBM,26.911,45.742,12.074,0.965

@@ -1,0 +1,6 @@
+Test,Value
+Seed stability: mean Spearman,0.977
+Seed stability: mean top-5 Jaccard,0.822
+Noise stability: median per-sample Spearman,0.996
+Noise stability: % identical top-3,93.15
+"Physical check: Spearman(G_t, SHAP of G_t)",0.946

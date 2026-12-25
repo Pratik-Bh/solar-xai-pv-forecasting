@@ -1,0 +1,41 @@
+Site,Year,Model,MAE,RMSE,nRMSE_pct,R2
+Jodhpur,2019,"Persistence (same hour, day before)",41.999,72.299,19.44,0.912
+Jodhpur,2019,Persistence (current value),267.546,316.034,84.978,-0.69
+Jodhpur,2019,Smart persistence (empirical clear-sky),38.162,70.246,18.888,0.917
+Jodhpur,2019,Smart persistence (physical clear-sky),79.131,107.865,29.004,0.803
+Jodhpur,2019,Ridge regression,41.094,62.888,16.91,0.933
+Jodhpur,2019,Random forest,33.448,55.495,14.922,0.948
+Jodhpur,2019,XGBoost,31.83,53.164,14.295,0.952
+Jodhpur,2019,LightGBM,31.297,52.142,14.02,0.954
+Jodhpur,2020,"Persistence (same hour, day before)",37.219,71.454,18.842,0.913
+Jodhpur,2020,Persistence (current value),269.803,318.021,83.861,-0.715
+Jodhpur,2020,Smart persistence (empirical clear-sky),33.223,64.041,16.887,0.93
+Jodhpur,2020,Smart persistence (physical clear-sky),76.299,105.272,27.76,0.812
+Jodhpur,2020,Ridge regression,38.047,61.689,16.267,0.935
+Jodhpur,2020,Random forest,29.11,52.854,13.937,0.953
+Jodhpur,2020,XGBoost,26.742,46.632,12.297,0.963
+Jodhpur,2020,LightGBM,27.104,47.012,12.397,0.963
+Jodhpur,2021,"Persistence (same hour, day before)",39.598,77.388,20.484,0.9
+Jodhpur,2021,Persistence (current value),267.221,316.889,83.877,-0.67
+Jodhpur,2021,Smart persistence (empirical clear-sky),31.607,62.047,16.423,0.936
+Jodhpur,2021,Smart persistence (physical clear-sky),76.372,105.432,27.907,0.815
+Jodhpur,2021,Ridge regression,40.095,65.84,17.427,0.928
+Jodhpur,2021,Random forest,29.93,56.474,14.948,0.947
+Jodhpur,2021,XGBoost,27.902,51.31,13.581,0.956
+Jodhpur,2021,LightGBM,27.915,51.006,13.501,0.957
+Jodhpur,2022,"Persistence (same hour, day before)",32.331,65.771,17.075,0.929
+Jodhpur,2022,Persistence (current value),271.284,321.054,83.349,-0.689
+Jodhpur,2022,Smart persistence (empirical clear-sky),27.832,57.165,14.841,0.946
+Jodhpur,2022,Smart persistence (physical clear-sky),74.247,102.255,26.547,0.829
+Jodhpur,2022,Ridge regression,34.808,57.307,14.878,0.946
+Jodhpur,2022,Random forest,24.164,45.466,11.803,0.966
+Jodhpur,2022,XGBoost,22.911,41.714,10.829,0.971
+Jodhpur,2022,LightGBM,23.027,41.667,10.817,0.972
+Jodhpur,2023,"Persistence (same hour, day before)",37.305,70.933,18.723,0.916
+Jodhpur,2023,Persistence (current value),271.155,319.524,84.34,-0.711
+Jodhpur,2023,Smart persistence (empirical clear-sky),32.654,61.431,16.215,0.937
+Jodhpur,2023,Smart persistence (physical clear-sky),76.436,105.14,27.752,0.815
+Jodhpur,2023,Ridge regression,39.014,61.157,16.143,0.937
+Jodhpur,2023,Random forest,28.126,49.168,12.978,0.959
+Jodhpur,2023,XGBoost,26.941,45.824,12.096,0.965
+Jodhpur,2023,LightGBM,26.911,45.742,12.074,0.965

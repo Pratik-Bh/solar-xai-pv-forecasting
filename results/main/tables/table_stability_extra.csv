@@ -1,0 +1,4 @@
+Test,Value
+LOYO mean Spearman,0.976
+LOYO mean top-5 Jaccard,0.841
+Physical check SunH_target,0.898

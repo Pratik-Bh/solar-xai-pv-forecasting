@@ -1,0 +1,4 @@
+Variant,nRMSE_pct,Split_PICP,Split_MPIW,Split_IS,Split_month_min,Split_month_max,CQR_PICP,CQR_MPIW,CQR_IS,CQR_month_min,CQR_month_max,Raw_PICP,Raw_MPIW,Raw_IS,Raw_month_min,Raw_month_max
+Full,12.56,89.48,136.19,239.11,71.82,99.04,89.74,110.91,171.1,80.47,95.88,84.3,102.3,172.99,74.49,91.95
+No yesterday-power,12.99,89.29,139.1,248.81,71.78,99.05,89.57,115.97,182.05,80.11,96.16,82.68,106.32,184.74,74.22,91.56
+No power history,12.99,89.45,140.36,248.83,72.62,98.87,89.32,114.88,181.81,80.79,95.67,82.43,105.22,184.68,72.93,91.38

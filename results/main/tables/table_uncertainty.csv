@@ -1,0 +1,4 @@
+Method,PICP_pct,MPIW,IntervalScore,Target_pct
+Raw quantile regression,85.88,104.46,172.05,90.0
+Split conformal,87.77,119.39,229.46,90.0
+CQR,89.12,108.67,171.04,90.0

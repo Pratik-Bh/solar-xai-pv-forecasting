@@ -1,0 +1,8 @@
+Comparison,folds_LightGBM_better,mean_diff_pct_points,p_Wilcoxon
+"LightGBM vs Persistence (same hour, day before)",5/5,-6.351,
+LightGBM vs Persistence (current value),5/5,-71.519,
+LightGBM vs Smart persistence (empirical clear-sky),5/5,-4.089,
+LightGBM vs Smart persistence (physical clear-sky),5/5,-15.232,
+LightGBM vs Ridge regression,5/5,-3.763,
+LightGBM vs Random forest,5/5,-1.156,
+LightGBM vs XGBoost,4/5,-0.058,

@@ -1,0 +1,4 @@
+Variant,seed_rho,seed_jaccard5,loyo_rho,loyo_jaccard5,noise_median_rho,noise_top3_identical_pct,phys_rho_G_t,phys_rho_SunH,top1,top1_share_pct,top3_share_pct,top5
+Full,0.977,0.822,0.976,0.841,0.996,93.25,0.946,0.898,P_same_hr_yday,36.6,67.3,P_same_hr_yday (36.6%); hour_sin (18.8%); G_std3 (11.9%); SunH_target (6.3%); P_t (4.6%)
+No yesterday-power,0.971,0.711,0.979,0.841,0.995,92.2,0.92,0.842,hour_sin,45.2,67.2,hour_sin (45.2%); G_std3 (14.9%); SunH_target (7.1%); doy_cos (6.4%); doy_sin (4.7%)
+No power history,0.98,1.0,0.965,1.0,0.995,93.95,0.94,0.927,hour_sin,36.0,63.2,hour_sin (36.0%); G_std3 (15.6%); SunH_target (11.6%); G_t (7.7%); doy_cos (7.4%)
